@@ -1,0 +1,2 @@
+# Oil-Spill-Detection-in-Marine-Environments-Using-Sentinel-1-SAR-with-Tiling-and-Anomaly
+Developed a marine oil spill detection system using Sentinel-1 SAR imagery, image tiling, and Z-score anomaly detection. Refined detections using GLCM texture analysis, connected components, and spatial filtering, achieving 88.23% region-level accuracy and an F1-score of 0.91, with GIS mapping and shapefile exports.
